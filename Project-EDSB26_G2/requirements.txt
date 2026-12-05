@@ -1,0 +1,21 @@
+# EDSB26_G2 - Telco Customer Churn
+# Packages the notebook (notebooks/Project-EDSB26_G2.ipynb) needs, for Python 3.13.
+# Install with:  python -m pip install -r requirements.txt
+# The exact versions installed are saved in requirements-installed.txt (pip freeze).
+
+# Data handling
+numpy>=2.1
+pandas>=2.2.3
+openpyxl>=3.1.5        # pandas.read_excel for the five .xlsx files
+
+# Statistics and machine learning
+scipy>=1.14.1
+scikit-learn>=1.6
+
+# Charts
+matplotlib>=3.9.2
+seaborn>=0.13.2
+
+# Notebook support
+jinja2>=3.1            # pandas DataFrame.style (formatted tables)
+ipykernel>=6.29        # runs the notebook in VS Code / Jupyter
