@@ -1,0 +1,36 @@
+# EDSB26_G2 - Telco Customer Churn
+# What Git must never track. Everything here can be rebuilt or is personal to one computer.
+
+# Python environment (rebuilt from requirements.txt)
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs made by the notebook (rebuilt with Restart + Run All)
+reports/generated/
+notebooks/reports_experiments_churn.csv
+
+# Gradio / Hugging Face local files
+Gradio/.gradio/
+Gradio/flagged/
+
+# Secrets and local settings
+.env
+*.env
+.vscode/
+.idea/
+
+# Office temporary files (created while an Excel or PowerPoint file is open)
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
